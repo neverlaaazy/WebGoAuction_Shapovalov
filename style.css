@@ -1,0 +1,127 @@
+body {
+    background-color: #eb8f2528;
+    color: black;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+    line-height: 1.5;
+}
+
+.nav {
+    margin-bottom: 20px;
+}
+
+.page-title {
+    color: black;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+}
+
+.card-title {
+    margin: 10px 0;
+}
+
+.card-title a {
+    color: #eb8f25;
+    text-decoration: none;
+}
+
+.card-title a:hover {
+    color: #b16a1a;
+    text-decoration: underline;
+}
+
+.card-price {
+    margin: 0;
+    color: black;
+}
+
+.badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.badge-auction {
+    color: #166534;
+}
+
+.badge-tender {
+    color: #9a3412;
+}
+
+.lot-title {
+    margin: 12px 0;
+}
+
+.lot-desc {
+    color: #334155;
+    margin-bottom: 20px;
+}
+
+/* .price-box {
+    background-color: #f8fafc;
+    padding: 15px;
+    border-radius: 6px;
+} */
+
+.current-price, .current-leader {
+    margin: 4px 0;
+}
+
+.form-box {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.input-field {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.textarea-field {
+    min-height: 100px;
+    max-height: 300px;
+    resize: vertical;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #eb8f25;
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #b16a1a;
+}
+
+.link-back {
+    color: #eb8f25;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.link-back:hover {
+    text-decoration: underline;
+}
