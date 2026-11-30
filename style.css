@@ -41,6 +41,21 @@ body {
     margin: 0;
     color: black;
 }
+.card-btn{
+    color: white;
+    border: 2px solid #eb8f25;
+    border-radius: 8px;
+    text-decoration: none;
+    padding: 5px;
+    background-color: #eb8f25;
+    transition: all 160ms ease;
+}
+.card-btn:hover,
+.card-btn:focus{
+    background-color: white;
+    color: #eb8f25;
+    /* border-color: white; */
+}
 
 .badge {
     display: inline-block;
@@ -66,12 +81,6 @@ body {
     color: #334155;
     margin-bottom: 20px;
 }
-
-/* .price-box {
-    background-color: #f8fafc;
-    padding: 15px;
-    border-radius: 6px;
-} */
 
 .current-price, .current-leader {
     margin: 4px 0;
@@ -124,4 +133,36 @@ body {
 
 .link-back:hover {
     text-decoration: underline;
+}
+
+.card-img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.lot-img {
+    width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    background-color: #f8fafc;
+    border-radius: 6px;
+    margin: 12px 0;
+}
+
+.file-label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #475569;
+}
+
+.time-badge {
+    display: inline-block;
+    margin-left: 8px;
+    font-size: 13px;
+    color: #64748b;
+    font-weight: bold;
 }

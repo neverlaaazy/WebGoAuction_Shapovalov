@@ -1,2 +1,3 @@
-Аукцион|MLG|MLG МУВИК\nO O MY GOD\nMOM GET THE CAMERAAAA|1200|Сергей
-Тендер|Душа|б/у нечистая\nСлегка с запашком|900000|Аллеборн
+Аукцион|Test|TestTestTest\nTestTest\nTestTestTestTest|11000|Сергей|/img/1796032447_Group.png|1796032507
+Аукцион|Test2|TestTestTTestestTest|10|Нет ставок|/img/1796032484_running_shoes_PNG5823.png|1796032544
+Тендер|TESTTEST|TESTTESTTESTTEST\nTESTTEST\nTEST\nTESTTESTTEST\nTEST|15000|Нет ставок|/img/1796032776_telephone.png|1796033676
